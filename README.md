@@ -22,7 +22,7 @@ ai-cli-webclone/
 ├── js/ # Additional JS files if needed
 └── img/ # Downloaded images
 
-  
+---
 
 ---
 
