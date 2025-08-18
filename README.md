@@ -3,7 +3,15 @@
 A simple **AI-powered CLI tool** that attempts to clone a given website locally.  
 It downloads the HTML, CSS, JavaScript, and images into a structured folder so you can open the site offline.
 
-## ⚠️ Important Note
+📂 Project structure
+
+ai-cli-webclone/
+  └── src/
+      ├── aiCleaner.js
+      ├── clone.js
+      └── index.js
+  
+⚠️ Important Note
 
 This is **not a fully working / proper website cloner**.  
 It has **some errors and missing parts** — for example:
