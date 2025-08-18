@@ -4,7 +4,7 @@ A simple **AI-powered CLI tool** that attempts to clone a given website locally.
 It downloads the HTML, CSS, JavaScript, and images into a structured folder so you can open the site offline.
 
 ---
-
+```
 ai-cli-webclone/
 ├── src/
 │ ├── index.js # CLI entry point (uses Commander)
@@ -23,7 +23,7 @@ ai-cli-webclone/
 └── img/ # Downloaded images
 
 ---
-
+```
 ---
 
 > ⚠️ **Disclaimer:**  
