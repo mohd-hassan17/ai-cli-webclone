@@ -7,20 +7,20 @@ It downloads the HTML, CSS, JavaScript, and images into a structured folder so y
 ```
 ai-cli-webclone/
 ├── src/
-│ ├── index.js # CLI entry point (uses Commander)
+│ ├── index.js 
 │ ├── clone.js # Main cloneWebsite function
-│ └── aiCleaner.js # Optional AI HTML cleaner
-├── package.json # Node.js project file
-├── package-lock.json # Dependency lock file
-├── README.md # Project documentation (with disclaimer & demo)
+│ └── aiCleaner.js 
+├── package.json 
+├── package-lock.json 
+├── README.md 
 └── output/ # Example output folder (created after running CLI)
-├── index.html # Cloned HTML file
-├── style.css # Combined CSS
-├── script.js # Combined JS
-└── assets/ # Folder for images and other assets
-├── css/ # Additional CSS files if needed
-├── js/ # Additional JS files if needed
-└── img/ # Downloaded images
+├── index.html 
+├── style.css 
+├── script.js 
+└── assets/ 
+├── css/ 
+├── js/ 
+└── img/ 
 
 ---
 ```
