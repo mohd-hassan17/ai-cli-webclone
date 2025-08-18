@@ -11,7 +11,7 @@ ai-cli-webclone/
       ├── clone.js
       └── index.js
   
-⚠️ Important Note
+⚠️ Note
 
 This is **not a fully working / proper website cloner**.  
 It has **some errors and missing parts** — for example:
