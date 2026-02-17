@@ -2,7 +2,7 @@
 
 A simple **AI-powered CLI tool** that attempts to clone a given website locally.  
 It downloads the HTML, CSS, JavaScript, and images into a structured folder so you can open the site offline.
-
+we can also add to clone in particular framework in future
 ---
 ```
 ai-cli-webclone/
